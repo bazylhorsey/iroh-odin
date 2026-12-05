@@ -1,6 +1,6 @@
 # iroh-odin
 
-Odin SDK for [iroh](https://iroh.computer): dial peers by public key and get
+Unofficial Odin SDK for [iroh](https://iroh.computer): dial peers by public key and get
 direct, encrypted QUIC connections, with relay fallback and hole punching.
 Built on the official C binding [iroh-c-ffi](https://github.com/n0-computer/iroh-c-ffi).
 
