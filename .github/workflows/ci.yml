@@ -38,7 +38,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: .build/iroh-c-ffi
-          key: iroh-c-ffi-${{ runner.os }}-${{ hashFiles('scripts/build-ffi.sh') }}
+          key: iroh-c-ffi-${{ runner.os }}-${{ hashFiles('scripts/build-ffi.sh', 'scripts/iroh-c-ffi.Cargo.lock') }}
 
       - name: Build iroh-c-ffi
         run: ./scripts/build-ffi.sh

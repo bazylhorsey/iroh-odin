@@ -54,7 +54,7 @@ odin run examples/echo -- connect <ticket> # terminal 2
 
 ## Build and test
 
-Needs [Odin](https://odin-lang.org) (dev-2026-12 or newer), Rust (via rustup) and git.
+Needs [Odin](https://odin-lang.org) (dev-2026-12 or newer), Rust 1.91+ (via rustup) and git.
 
 ```sh
 ./scripts/test.sh           # builds iroh-c-ffi on first run (~2 min), then runs all tests
@@ -80,9 +80,11 @@ Tests use local-only endpoints (no relay), so they run offline in well under a s
 - `tests/` - raw and API tests
 - `examples/` - hello and echo
 - `scripts/build-ffi.sh` - builds the pinned iroh-c-ffi into `iroh/raw/lib/`
+- `scripts/iroh-c-ffi.Cargo.lock` - the lockfile it builds with
 - `docs/iroh-c-ffi-notes.md` - survey of the C API
 
-Pinned to iroh-c-ffi `013d896` (v0.101.0), iroh 1.0.0.
+Pinned to iroh-c-ffi `013d896` (v0.101.0), built against iroh 1.6.0.
+Upstream's own lockfile is still on iroh 1.0.2, so the build script swaps in ours.
 CI runs on Linux x86_64 and macOS arm64. Windows link flags are in place but untested.
 
 ## License

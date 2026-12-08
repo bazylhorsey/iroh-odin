@@ -4,7 +4,8 @@
 // behaviour match the C API exactly; see the doc comments in that header.
 // Most code should use the higher-level `iroh` package instead.
 //
-// Pinned to: iroh-c-ffi 0.101.0 (013d896), iroh 1.0.0.
+// Pinned to: iroh-c-ffi 0.101.0 (013d896), built with iroh 1.6.0
+// (see scripts/iroh-c-ffi.Cargo.lock).
 package iroh_raw
 
 import "core:c"

@@ -21,7 +21,7 @@ import raw "raw"
 
 // Version of this SDK, and the upstream versions it is pinned to.
 VERSION            :: "0.1.0"
-IROH_VERSION       :: "1.0.0"
+IROH_VERSION       :: "1.6.0"
 IROH_C_FFI_VERSION :: "0.101.0"
 
 // ---------------------------------------------------------------------------
